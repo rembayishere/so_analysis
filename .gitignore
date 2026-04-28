@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# PyInstaller
+dist/
+build/
+*.spec
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# ELF Tools (Third-party executables)
+ELF工具集合/
+*.exe
+*.dll
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary
+*.tmp
+*.bak
+*~
+
+# Analysis Results
+*.analysis.txt
+*.simple.txt
+*.disasm.txt
+
+# Secrets
+.env
+*.pem
+*.key
+secrets.py
+*password*.txt
+*password*.py
+*secret*.txt
+*secret*.py
+*private*.txt
+*token*.txt
+
+# Docs
+docs/
